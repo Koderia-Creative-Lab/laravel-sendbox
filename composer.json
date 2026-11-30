@@ -1,0 +1,54 @@
+{
+    "name": "koderia-creative-lab/laravel-sendbox",
+    "description": "A modern Laravel client for the Sendbox shipping and logistics API.",
+    "keywords": [
+        "laravel",
+        "sendbox",
+        "shipping",
+        "logistics",
+        "nigeria",
+        "courier",
+        "delivery"
+    ],
+    "homepage": "https://github.com/Koderia-Creative-Lab/laravel-sendbox",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Koderia Creative Lab",
+            "email": "iconcept573@gmail.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.1|^8.2|^8.3",
+        "illuminate/support": "^9.0|^10.0|^11.0",
+        "illuminate/http": "^9.0|^10.0|^11.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.5|^10.0",
+        "orchestra/testbench": "^7.0|^8.0|^9.0",
+        "mockery/mockery": "^1.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Koderia\\Sendbox\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Koderia\\Sendbox\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Koderia\\Sendbox\\SendboxServiceProvider"
+            ],
+            "aliases": {
+                "Sendbox": "Koderia\\Sendbox\\Facades\\Sendbox"
+            }
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
